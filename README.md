@@ -92,7 +92,8 @@ canvas {
 
 
 ## OUTPUT
-![alt text](<Screenshot (32).png>)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a3e917ce-c0cc-4ba9-ae54-ec23728c28be" />
+
 
 
 ## RESULT
